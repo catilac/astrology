@@ -28,6 +28,7 @@ const { title = 'Oh, hello', description } = Astro.props;
 
    <body>
       <a class="skip-link" href="#content">Skip to content</a>
+      <p class="banner">☽ Open for contract work ☾</p>
       <div class="page" id="top">
          <aside class="sidebar">
             <SMWHead />
@@ -79,6 +80,16 @@ const { title = 'Oh, hello', description } = Astro.props;
       margin: 0;
       font-family: var(--font-mono);
       color: var(--color-text);
+   }
+   .banner {
+      margin: 0;
+      padding: var(--space-2) var(--space-4);
+      background: var(--moon-heavy);
+      color: var(--moon-gray);
+      font-family: var(--font-mono);
+      font-weight: bold;
+      text-align: center;
+      letter-spacing: 0.05em;
    }
    .skip-link {
       position: absolute;
