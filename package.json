@@ -10,8 +10,8 @@
     "write": "concurrently -k -n site,editor -c magenta,cyan \"astro dev --port 4321\" \"vite --config tools/editor/vite.config.ts --open\""
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "astro": "^7.3.6"
+    "@astrojs/rss": "^4.0.20",
+    "astro": "^7.5.5"
   },
   "allowScripts": {
     "fsevents@2.3.3": true,
